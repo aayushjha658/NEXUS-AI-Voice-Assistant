@@ -1,0 +1,14 @@
+﻿{
+    "workspace":  "workspace",
+    "ollama_model":  "llama3.2",
+    "whisper_model":  "small",
+    "whisper_device":  "cuda",
+    "whisper_compute_type":  "float16",
+    "max_agent_steps":  18,
+    "max_file_bytes":  1000000,
+    "max_read_chars":  26000,
+    "max_context_files":  250,
+    "voice_language":  "auto",
+    "require_approval_for_writes":  true,
+    "require_approval_for_tests":  true
+}

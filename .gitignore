@@ -1,0 +1,36 @@
+﻿# Python environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Private configuration
+.env
+.env.*
+!.env.example
+secrets.json
+credentials.json
+
+# Runtime workspace and generated data
+workspace/
+logs/
+*.log
+*.wav
+*.mp3
+
+# Model files
+*.gguf
+*.pt
+*.pth
+*.bin
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

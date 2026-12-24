@@ -1,0 +1,8 @@
+ollama
+pyttsx3
+SpeechRecognition
+PyAudio
+faster-whisper
+pyautogui
+pystray
+Pillow
